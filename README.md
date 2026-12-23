@@ -6,4 +6,4 @@
 
 Entry for the make.fun bounty [Byte Golf: Sort TSV Rows by Column Two](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259).
 
-`main.py` reads `/input/tsv-sort.in` and writes `/output/tsv-sort.out`.
+`main.ts` reads `/input/<id>.in` and writes `/output/<id>.out`.
